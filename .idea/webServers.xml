@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="WebServers">
+    <option name="servers">
+      <webServer id="a6d1c31a-9b8c-4faa-8eff-96f1bf0c097b" name="gpunew">
+        <fileTransfer accessType="SFTP" host="1.95.10.212" port="10010" sshConfigId="0dadc996-da48-4076-aeed-8e1d575af914" sshConfig="root@1.95.10.212:10010 password">
+          <advancedOptions>
+            <advancedOptions dataProtectionLevel="Private" passiveMode="true" shareSSLContext="true" />
+          </advancedOptions>
+        </fileTransfer>
+      </webServer>
+    </option>
+  </component>
+</project>
